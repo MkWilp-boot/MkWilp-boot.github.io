@@ -454,18 +454,21 @@ footer{
     <a class="mailto" href="mailto:joao.vic.fernandes@pm.me">joao.vic.fernandes@pm.me</a>
     <div class="links">
       <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-fernandes/" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/SEU-USUARIO" rel="noopener">GitHub</a>
-      <a href="https://github.com/SEU-USUARIO/orth" rel="noopener">Repositório do ORTH</a>
+      <a href="https://github.com/MkWilp-boot" rel="noopener">GitHub</a>
+      <a href="https://github.com/MkWilp-boot/orth" rel="noopener">Repositório do ORTH</a>
     </div>
     <footer>
       <span>Osasco, São Paulo, Brasil</span>
-      <span>© 2026 João Victor Fernandes</span>
+      <span id="spnRightsReserved">© 2026 João Victor Fernandes</span>
     </footer>
   </div>
 </section>
 
 <script>
 (function(){
+  var currentYear = new Date().getFullYear();
+  document.getElementById('spnRightsReserved').innerText = `© ${currentYear} João Victor Fernandes`;
+  
   var TOKENS=['2','3','+','4','*','.'];
   var STEPS=[
     {stack:['2'],note:'push 2 — o literal vai direto para o topo da pilha.',out:''},
